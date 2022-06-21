@@ -21,6 +21,7 @@ A,W,S,D->moviment
 Space->dash (fa un dash en la direcio AWSD que presionis)
 R-> Recarrega el arma
 MouseClick->dispara en aquella direcció en cas que quedin bales, en cas que no, recarrega
+P-> menú de pausa
 
 Funcionament:
 El cotxe taronja és el teu i és en el que omples la benzina, es troba en la cantonada dreta d'abaix del mapa. De tots els altres cotxes es pot agafar benzina. Els blaus solen tenir-ne més que els verds. Si et dona una bala perds vida (normalment 1, peró si augmenta molt la dificultat hi ha enemics que treuen 2) i et tornes inmortal per un moment. Mentres fas el dash ets inmortal també. L'objectiu és omplir el màxim de litres abans que s'acabi el temps o et moris. Les bales del rifle atravessen.
